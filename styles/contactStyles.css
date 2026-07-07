@@ -92,6 +92,26 @@ body {
   color: inherit;        
 }
 
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  text-decoration: none;
+  color: rgba(200, 200, 200, 0.8);
+  transition: color 0.3s ease;
+}
+
+.social-link:hover {
+  color: white;
+}
+
+.social-icon {
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
 @media (max-width: 1024px) {
   .logo {
     width: 95vw;
